@@ -146,7 +146,7 @@ Mise en place d'une solution de sauvegarde Veeam d'un serveur web Linux vers un 
 
 **Localisation : France**
 
-[LinkedIn](https://linkedin.com/in/kabir-boutchou) · [Portfolio](https://kabir-it.notion.site/portfolio) · [Email](mailto:boutchoukabir@gmail.com)
+[LinkedIn](https://linkedin.com/in/kabir-boutchou) · [Portfolio](https://kabir-it.tech/) · [Email](mailto:boutchoukabir@gmail.com)
 
 
 ### 🛡️ Merci de votre visite !
