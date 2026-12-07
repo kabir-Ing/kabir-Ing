@@ -151,7 +151,7 @@ Mise en place d'une solution de sauvegarde Veeam d'un serveur web Linux vers un 
 
 ### 🛡️ Merci de votre visite !
 
-**Apprendre • Construire • Sécuriser • Progresser**
+**Analyser • Résoudre • Optimiser • Sécuriser**
 
 
 
